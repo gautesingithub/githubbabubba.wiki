@@ -1,1 +1,1 @@
-[Lydfirmaet EKKO](https://lydfirmaetekko.no/start)
+[Lydfirmaet EKKO](https://lydfirmaetekko.no/start) - [Noe annet](https://3.basecamp.com/4241259/projects/12710189)
